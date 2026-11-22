@@ -1,0 +1,33 @@
+C:\Users\aser\Desktop\Booking Project\Booking Api\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\aser\Desktop\Booking Project\Booking Api\bin\Debug\net10.0\appsettings.json
+C:\Users\aser\Desktop\Booking Project\Booking Api\bin\Debug\net10.0\Booking Api.staticwebassets.endpoints.json
+C:\Users\aser\Desktop\Booking Project\Booking Api\bin\Debug\net10.0\Booking Api.exe
+C:\Users\aser\Desktop\Booking Project\Booking Api\bin\Debug\net10.0\Booking Api.deps.json
+C:\Users\aser\Desktop\Booking Project\Booking Api\bin\Debug\net10.0\Booking Api.runtimeconfig.json
+C:\Users\aser\Desktop\Booking Project\Booking Api\bin\Debug\net10.0\Booking Api.dll
+C:\Users\aser\Desktop\Booking Project\Booking Api\bin\Debug\net10.0\Booking Api.pdb
+C:\Users\aser\Desktop\Booking Project\Booking Api\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\aser\Desktop\Booking Project\Booking Api\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\aser\Desktop\Booking Project\Booking Api\obj\Debug\net10.0\Booking Api.csproj.AssemblyReference.cache
+C:\Users\aser\Desktop\Booking Project\Booking Api\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\aser\Desktop\Booking Project\Booking Api\obj\Debug\net10.0\Booking Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aser\Desktop\Booking Project\Booking Api\obj\Debug\net10.0\Booking Api.AssemblyInfoInputs.cache
+C:\Users\aser\Desktop\Booking Project\Booking Api\obj\Debug\net10.0\Booking Api.AssemblyInfo.cs
+C:\Users\aser\Desktop\Booking Project\Booking Api\obj\Debug\net10.0\Booking Api.csproj.CoreCompileInputs.cache
+C:\Users\aser\Desktop\Booking Project\Booking Api\obj\Debug\net10.0\Booking Api.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\aser\Desktop\Booking Project\Booking Api\obj\Debug\net10.0\Booking Api.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\aser\Desktop\Booking Project\Booking Api\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\aser\Desktop\Booking Project\Booking Api\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\aser\Desktop\Booking Project\Booking Api\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\aser\Desktop\Booking Project\Booking Api\obj\Debug\net10.0\scopedcss\bundle\Booking Api.styles.css
+C:\Users\aser\Desktop\Booking Project\Booking Api\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\aser\Desktop\Booking Project\Booking Api\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\aser\Desktop\Booking Project\Booking Api\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\aser\Desktop\Booking Project\Booking Api\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\aser\Desktop\Booking Project\Booking Api\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\aser\Desktop\Booking Project\Booking Api\obj\Debug\net10.0\Booking .72AA737C.Up2Date
+C:\Users\aser\Desktop\Booking Project\Booking Api\obj\Debug\net10.0\Booking Api.dll
+C:\Users\aser\Desktop\Booking Project\Booking Api\obj\Debug\net10.0\refint\Booking Api.dll
+C:\Users\aser\Desktop\Booking Project\Booking Api\obj\Debug\net10.0\Booking Api.pdb
+C:\Users\aser\Desktop\Booking Project\Booking Api\obj\Debug\net10.0\Booking Api.genruntimeconfig.cache
+C:\Users\aser\Desktop\Booking Project\Booking Api\obj\Debug\net10.0\ref\Booking Api.dll
