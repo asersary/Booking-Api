@@ -1,6 +1,12 @@
-@Booking_Api_HostAddress = http://localhost:5004
+@Booking_Api_HostAddress = http://booking-api-dotnet.runasp.net
 
-GET {{Booking_Api_HostAddress}}/weatherforecast/
-Accept: application/json
+POST  {{Booking_Api_HostAddress}}/auth/register
+Content-Type: application/json
+{
+  "username": "testuser",
+  "email": "testuser@example.com",
+  "confirmPassword": "Test@123",
+  "password": "Test@123"
+}
 
 ###
