@@ -92,11 +92,8 @@ app.UseExceptionHandler(ErrorApp =>
         context.Response.StatusCode = 500;
         await context.Response.WriteAsJsonAsync(new { Message = "An unexpected error occurred. Please try again later." });
 }); });
-if (app.Environment.IsDevelopment())
-{
-    app.UseSwagger();
-    app.UseSwaggerUI();
-}
+app.UseSwagger();
+app.UseSwaggerUI();
 app.UseHttpsRedirection();
 app.UseAuthentication();
 app.UseAuthorization();

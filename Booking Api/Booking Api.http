@@ -1,7 +1,8 @@
 @Booking_Api_HostAddress = http://booking-api-dotnet.runasp.net
 
-POST  {{Booking_Api_HostAddress}}/auth/register
+POST  {{Booking_Api_HostAddress}}/api/Auth/register
 Content-Type: application/json
+
 {
   "username": "testuser",
   "email": "testuser@example.com",
@@ -9,4 +10,17 @@ Content-Type: application/json
   "password": "Test@123"
 }
 
-###
+##############################
+
+POST {{Booking_Api_HostAddress}}/api/Auth/login
+Content-Type: application/json
+
+{
+  "email": "testuser@example.com",
+  "password": "Test@123"
+}
+
+#############################
+
+GET {{Booking_Api_HostAddress}}/api/Bookings
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6ImIzOGE1ZDZkLWJkZmEtNGNiYy1hNWZkLTgzODk1OTc5YTRmYiIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL25hbWUiOiJ0ZXN0dXNlciIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6InRlc3R1c2VyQGV4YW1wbGUuY29tIiwiZXhwIjoxNzk3MDk0MTc2LCJpc3MiOiJCb29raW5nQXBpIiwiYXVkIjoiQm9va2luZ0FwaVVzZXJzIn0.usQjbApjVPfrZ56hcxd7ZlljwTi-2Lf8b_pyr_4-8Zw
